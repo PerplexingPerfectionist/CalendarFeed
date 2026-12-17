@@ -119,7 +119,7 @@ function generateIcs(events) {
     'PRODID:-//Kimi Claw//BG Horror Club Movie Tracker//EN',
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
-    'X-WR-CALNAME:Capitol Theatre Screenings',
+    'X-WR-CALNAME:Capitol Theater Screenings',
     'X-WR-TIMEZONE:America/Chicago',
     'BEGIN:VTIMEZONE',
     'TZID:America/Chicago',
@@ -168,10 +168,10 @@ function generateIcs(events) {
       : escapeIcs(summaryBase);
     const description = escapeIcs(
       isHorrorClub 
-        ? `BG Horror Club screening at Capitol Theatre\nSource: BG Horror Club`
-        : `Capitol Theatre screening\nSource: Capitol Theatre calendar`
+        ? `BG Horror Club screening at Capitol Theater\nSource: BG Horror Club`
+        : `Capitol Theater screening\nSource: Capitol Theater calendar`
     );
-    const location = escapeIcs('Capitol Theatre, Bowling Green, KY');
+    const location = escapeIcs('Capitol Theater, Bowling Green, KY');
 
     lines.push(
       'BEGIN:VEVENT',

@@ -1,12 +1,12 @@
-# Capitol Theatre Calendar Feeds
+# Capitol Theater Calendar Feeds
 
-ICS calendar feeds for Capitol Theatre / BG Horror Club screenings.
+ICS calendar feeds for Capitol Theater / BG Horror Club screenings.
 
 ## Feeds
 
 | Calendar | URL | Description |
 |----------|-----|-------------|
-| Movie Tracker | `https://PerplexingPerfectionist.github.io/CalendarFeed/calendars/movie-tracker.ics` | Upcoming Capitol Theatre & BG Horror Club screenings |
+| Movie Tracker | `https://PerplexingPerfectionist.github.io/CalendarFeed/calendars/movie-tracker.ics` | Upcoming Capitol Theater & BG Horror Club screenings |
 
 ## Subscribing in Google Calendar
 
