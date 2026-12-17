@@ -9,8 +9,21 @@ function escapeIcs(str) {
   return str
     .replace(/\\/g, '\\\\')
     .replace(/;/g, '\\;')
-    .replace(/,/g, '\\,')
     .replace(/\n/g, '\\n');
+}
+
+// Current date in America/Chicago. The box runs Asia/Shanghai, so
+// new Date() "today" is up to 14 hours ahead of the calendar's timezone;
+// using it for the year-rollover check pushed a Dec 17 screening to 2027.
+function chicagoToday() {
+  const parts = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/Chicago',
+    year: 'numeric',
+    month: 'numeric',
+    day: 'numeric',
+  }).formatToParts(new Date());
+  const val = (t) => parseInt(parts.find((p) => p.type === t).value, 10);
+  return { year: val('year'), month: val('month') - 1, day: val('day') };
 }
 
 function uidFor(title, year, month, day) {
@@ -51,8 +64,8 @@ function parseTracker(md) {
 function parseDateTime(dateStr, timeStr) {
   // dateStr like "Sun, Aug 2" or "Mon, Sep 8"
   // timeStr like "7:00 pm"
-  const now = new Date();
-  const year = now.getFullYear();
+  const ct = chicagoToday();
+  const year = ct.year;
   
   const monthMap = {
     jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5,
@@ -75,12 +88,11 @@ function parseDateTime(dateStr, timeStr) {
   if (ampm === 'pm' && hour !== 12) hour += 12;
   if (ampm === 'am' && hour === 12) hour = 0;
   
+  // Tracker dates are yearless. Roll to next year only when the screening
+  // DATE (not datetime) is already past in America/Chicago — same-day
+  // showings must never roll, no matter when the sync runs.
   const d = new Date(year, month, day, hour, minute);
-  
-  // If the date is in the past, assume next year
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
-  if (d < today) {
+  if (month < ct.month || (month === ct.month && day < ct.day)) {
     d.setFullYear(year + 1);
   }
   

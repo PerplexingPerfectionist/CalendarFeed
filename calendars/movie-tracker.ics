@@ -24,12 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:rare-exports-a-christmas-tale-with-bg-ho-20271217@capitol-bghorror
-DTSTART;TZID=America/Chicago:20271217T190000
-DTEND;TZID=America/Chicago:20271217T210000
+UID:rare-exports-a-christmas-tale-with-bg-ho-20261217@capitol-bghorror
+DTSTART;TZID=America/Chicago:20261217T190000
+DTEND;TZID=America/Chicago:20261217T210000
 SUMMARY:Rare Exports: A Christmas Tale (with BG Horror Club)
 DESCRIPTION:Capitol Theatre screening\nSource: Capitol Theatre calendar
-LOCATION:Capitol Theatre\, Bowling Green\, KY
+LOCATION:Capitol Theatre, Bowling Green, KY
 END:VEVENT
 BEGIN:VEVENT
 UID:edward-scissorhands-20261219@capitol-bghorror
@@ -37,7 +37,7 @@ DTSTART;TZID=America/Chicago:20261219T170000
 DTEND;TZID=America/Chicago:20261219T190000
 SUMMARY:Edward Scissorhands
 DESCRIPTION:Capitol Theatre screening\nSource: Capitol Theatre calendar
-LOCATION:Capitol Theatre\, Bowling Green\, KY
+LOCATION:Capitol Theatre, Bowling Green, KY
 END:VEVENT
 BEGIN:VEVENT
 UID:eternal-sunshine-of-the-spotless-mind-20261230@capitol-bghorror
@@ -45,7 +45,7 @@ DTSTART;TZID=America/Chicago:20261230T183000
 DTEND;TZID=America/Chicago:20261230T203000
 SUMMARY:Eternal Sunshine of the Spotless Mind
 DESCRIPTION:Capitol Theatre screening\nSource: Capitol Theatre calendar
-LOCATION:Capitol Theatre\, Bowling Green\, KY
+LOCATION:Capitol Theatre, Bowling Green, KY
 END:VEVENT
 BEGIN:VEVENT
 UID:the-thing-20270113@capitol-bghorror
@@ -53,7 +53,7 @@ DTSTART;TZID=America/Chicago:20270113T183000
 DTEND;TZID=America/Chicago:20270113T203000
 SUMMARY:The Thing
 DESCRIPTION:Capitol Theatre screening\nSource: Capitol Theatre calendar
-LOCATION:Capitol Theatre\, Bowling Green\, KY
+LOCATION:Capitol Theatre, Bowling Green, KY
 END:VEVENT
 BEGIN:VEVENT
 UID:enter-the-dragon-20270127@capitol-bghorror
@@ -61,6 +61,6 @@ DTSTART;TZID=America/Chicago:20270127T183000
 DTEND;TZID=America/Chicago:20270127T203000
 SUMMARY:Enter the Dragon
 DESCRIPTION:Capitol Theatre screening\nSource: Capitol Theatre calendar
-LOCATION:Capitol Theatre\, Bowling Green\, KY
+LOCATION:Capitol Theatre, Bowling Green, KY
 END:VEVENT
 END:VCALENDAR
