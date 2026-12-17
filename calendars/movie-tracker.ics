@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Kimi Claw//BG Horror Club Movie Tracker//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Capitol Theater Screenings
+X-WR-CALNAME:Capitol Theatre Screenings
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -28,39 +28,39 @@ UID:rare-exports-a-christmas-tale-with-bg-ho-20261217@capitol-bghorror
 DTSTART;TZID=America/Chicago:20261217T190000
 DTEND;TZID=America/Chicago:20261217T210000
 SUMMARY:Rare Exports: A Christmas Tale (with BG Horror Club)
-DESCRIPTION:Capitol Theater screening\nSource: Capitol Theater calendar
-LOCATION:Capitol Theater, Bowling Green, KY
+DESCRIPTION:Capitol Theatre screening\nSource: Capitol Theatre calendar
+LOCATION:Capitol Theatre, Bowling Green, KY
 END:VEVENT
 BEGIN:VEVENT
 UID:edward-scissorhands-20261219@capitol-bghorror
 DTSTART;TZID=America/Chicago:20261219T170000
 DTEND;TZID=America/Chicago:20261219T190000
 SUMMARY:Edward Scissorhands
-DESCRIPTION:Capitol Theater screening\nSource: Capitol Theater calendar
-LOCATION:Capitol Theater, Bowling Green, KY
+DESCRIPTION:Capitol Theatre screening\nSource: Capitol Theatre calendar
+LOCATION:Capitol Theatre, Bowling Green, KY
 END:VEVENT
 BEGIN:VEVENT
 UID:eternal-sunshine-of-the-spotless-mind-20261230@capitol-bghorror
 DTSTART;TZID=America/Chicago:20261230T183000
 DTEND;TZID=America/Chicago:20261230T203000
 SUMMARY:Eternal Sunshine of the Spotless Mind
-DESCRIPTION:Capitol Theater screening\nSource: Capitol Theater calendar
-LOCATION:Capitol Theater, Bowling Green, KY
+DESCRIPTION:Capitol Theatre screening\nSource: Capitol Theatre calendar
+LOCATION:Capitol Theatre, Bowling Green, KY
 END:VEVENT
 BEGIN:VEVENT
 UID:the-thing-20270113@capitol-bghorror
 DTSTART;TZID=America/Chicago:20270113T183000
 DTEND;TZID=America/Chicago:20270113T203000
 SUMMARY:The Thing
-DESCRIPTION:Capitol Theater screening\nSource: Capitol Theater calendar
-LOCATION:Capitol Theater, Bowling Green, KY
+DESCRIPTION:Capitol Theatre screening\nSource: Capitol Theatre calendar
+LOCATION:Capitol Theatre, Bowling Green, KY
 END:VEVENT
 BEGIN:VEVENT
 UID:enter-the-dragon-20270127@capitol-bghorror
 DTSTART;TZID=America/Chicago:20270127T183000
 DTEND;TZID=America/Chicago:20270127T203000
 SUMMARY:Enter the Dragon
-DESCRIPTION:Capitol Theater screening\nSource: Capitol Theater calendar
-LOCATION:Capitol Theater, Bowling Green, KY
+DESCRIPTION:Capitol Theatre screening\nSource: Capitol Theatre calendar
+LOCATION:Capitol Theatre, Bowling Green, KY
 END:VEVENT
 END:VCALENDAR
